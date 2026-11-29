@@ -1,6 +1,6 @@
 use zed_extension_api::{self as zed, LanguageServerId, Result, settings::LspSettings};
 
-const SERVER_ID: &str = "tp7ls";
+const SERVER_ID: &str = "fpls";
 
 struct Tp7Extension;
 
@@ -42,7 +42,7 @@ impl zed::Extension for Tp7Extension {
             });
         }
         Err(
-            "Cannot find `fpls` on PATH. Add its directory to PATH or set `lsp.tp7ls.binary.path` \
+            "Cannot find `fpls` on PATH. Add its directory to PATH or set `lsp.fpls.binary.path` \
              in Zed's settings.json to the full path of the `fpls` executable."
                 .to_string(),
         )

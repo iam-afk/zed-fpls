@@ -22,7 +22,7 @@ server's semantic tokens, so no `highlights.scm` is shipped.
     }
   },
   "lsp": {
-    "tp7ls": {
+    "fpls": {
       "binary": { "path": "/path/to/tp7ls/build/fpls" },
       "initialization_options": { "toolchain": "/path/to/TP" }
     }

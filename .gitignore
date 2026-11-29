@@ -1,0 +1,5 @@
+/target/
+/extension.wasm
+
+# Zed fetches and builds the grammar declared in extension.toml.
+/grammars/

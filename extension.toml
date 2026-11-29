@@ -1,0 +1,15 @@
+id = "turbo-pascal"
+name = "Turbo Pascal 7"
+version = "0.1.0"
+schema_version = 1
+authors = ["andreyrmg"]
+description = "Turbo Pascal 7 language server: diagnostics, formatting, navigation, completion, rename."
+repository = "https://example.invalid/tp7ls-zed"
+
+[grammars.pascal]
+repository = "https://github.com/Isopod/tree-sitter-pascal"
+rev = "042119eca2e18a60e56317fb06ee3ba5c32cb447"
+
+[language_servers.tp7ls]
+name = "TP7 Language Server"
+languages = ["Turbo Pascal"]

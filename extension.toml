@@ -8,7 +8,7 @@ repository = "https://example.invalid/tp7ls-zed"
 
 [grammars.pascal]
 repository = "https://github.com/Isopod/tree-sitter-pascal"
-rev = "042119eca2e18a60e56317fb06ee3ba5c32cb447"
+rev = "3a274dce7346b7d5e3238ff7450e0a45c0701d78"
 
 [language_servers.fpls]
 name = "TP7 Language Server"
